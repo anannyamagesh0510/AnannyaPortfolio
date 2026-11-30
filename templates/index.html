@@ -1,0 +1,663 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Anannya Magesh — Computer Engineering student at NMIMS, exploring software development, programming, databases and emerging technologies.">
+    <meta name="theme-color" content="#101422">
+
+    <title>Anannya Magesh | Computer Engineering Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+<div class="grid-background"></div>
+
+<header class="header">
+    <nav class="navbar">
+
+        <a href="#home" class="logo">AM<span>.</span></a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#contact" class="nav-button">
+            Let's Connect <span>↗</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+    </nav>
+</header>
+
+<main>
+
+    <!-- HERO -->
+
+    <section class="hero section-container" id="home">
+
+        <div class="hero-content reveal">
+
+            <div class="availability">
+                <span class="status-dot"></span>
+                OPEN TO LEARNING & OPPORTUNITIES
+            </div>
+
+            <p class="eyebrow">HELLO, WORLD! I'M</p>
+
+            <h1>
+                Anannya
+                <span class="gradient-text">Magesh.</span>
+            </h1>
+
+            <h2>
+                Computer Engineering Student
+                <br>
+                <span class="typing-text" id="typingText"></span>
+                <span class="typing-cursor">|</span>
+            </h2>
+
+            <p class="hero-description">
+                Exploring programming, software development and emerging
+                technologies. I enjoy turning ideas into meaningful
+                digital experiences through creativity, curiosity and code.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="primary-button">
+                    Explore My Work <span>↗</span>
+                </a>
+
+                <a href="#about" class="secondary-button">
+                    Discover More
+                </a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/anannyamagesh0510"
+                   target="_blank" rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
+
+                <a href="https://www.linkedin.com/in/anannya-magesh-b9b24b30a/"
+                   target="_blank" rel="noopener noreferrer">
+                    LinkedIn ↗
+                </a>
+            </div>
+
+        </div>
+
+        <div class="hero-visual reveal">
+
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+
+            <div class="code-card">
+
+                <div class="code-header">
+                    <div class="window-dots">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <p>developer.py</p>
+                </div>
+
+                <div class="code-content">
+                    <p><span class="purple">class</span> Developer:</p>
+                    <p class="indent">name = <span class="green">"Anannya"</span></p>
+                    <p class="indent">field = <span class="green">"Computer Engineering"</span></p>
+                    <p class="indent">skills = [</p>
+                    <p class="indent2"><span class="green">"Python"</span>, <span class="green">"C"</span>,</p>
+                    <p class="indent2"><span class="green">"Web Development"</span>,</p>
+                    <p class="indent2"><span class="green">"Databases"</span></p>
+                    <p class="indent">]</p>
+                    <br>
+                    <p class="indent"><span class="purple">def</span> create():</p>
+                    <p class="indent2"><span class="orange">return</span> <span class="green">"Ideas into reality"</span></p>
+                </div>
+
+                <div class="code-footer">
+                    <span class="status-dot"></span>
+                    Always learning. Always building.
+                </div>
+
+            </div>
+
+            <div class="floating-tag tag-one">Python</div>
+            <div class="floating-tag tag-two">Creative Mind</div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+
+    <section class="section section-container" id="about">
+
+        <div class="section-heading reveal">
+            <p class="section-label">01 / ABOUT ME</p>
+            <h2>Curious by nature. <span class="gradient-text">Driven by ideas.</span></h2>
+        </div>
+
+        <div class="about-layout">
+
+            <div class="about-card glass-card reveal">
+
+                <p class="card-kicker">A LITTLE ABOUT MYSELF</p>
+
+                <h3>Building my foundation in technology, one project at a time.</h3>
+
+                <p>
+                    I'm Anannya Magesh, a Computer Engineering undergraduate
+                    at SVKM's NMIMS Mukesh Patel School of Technology
+                    Management & Engineering.
+                </p>
+
+                <p>
+                    I'm interested in software development, artificial
+                    intelligence, databases and emerging technologies.
+                    I enjoy experimenting with programming and discovering
+                    tools that help turn ideas into practical projects.
+                </p>
+
+                <p>
+                    Outside technology, I enjoy creative design,
+                    content creation and visual storytelling. My sporting
+                    experiences have helped me develop discipline,
+                    teamwork and adaptability.
+                </p>
+
+                <p>
+                    My current focus is strengthening my technical
+                    fundamentals, building projects and continuously
+                    learning through practical experience.
+                </p>
+
+            </div>
+
+            <div class="about-highlights reveal">
+
+                <div class="highlight-card">
+                    <span class="highlight-icon">⌘</span>
+                    <div>
+                        <h4>Technology</h4>
+                        <p>Software development and emerging technologies.</p>
+                    </div>
+                </div>
+
+                <div class="highlight-card">
+                    <span class="highlight-icon">✦</span>
+                    <div>
+                        <h4>Creativity</h4>
+                        <p>Design, content creation and visual storytelling.</p>
+                    </div>
+                </div>
+
+                <div class="highlight-card">
+                    <span class="highlight-icon">↗</span>
+                    <div>
+                        <h4>Growth</h4>
+                        <p>Learning continuously and taking on new challenges.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- SKILLS -->
+
+    <section class="section section-container" id="skills">
+
+        <div class="section-heading reveal">
+            <p class="section-label">02 / MY TOOLKIT</p>
+            <h2>Skills & <span class="gradient-text">Interests.</span></h2>
+            <p class="section-subtitle">
+                Technologies and creative areas I'm learning and exploring.
+            </p>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card reveal">
+                <span class="skill-icon">🐍</span>
+                <h3>Python</h3>
+                <p>Programming, application development and logic building.</p>
+                <span class="skill-category">PROGRAMMING</span>
+            </div>
+
+            <div class="skill-card reveal">
+                <span class="skill-icon">C</span>
+                <h3>C Programming</h3>
+                <p>Programming fundamentals and problem solving.</p>
+                <span class="skill-category">PROGRAMMING</span>
+            </div>
+
+            <div class="skill-card reveal">
+                <span class="skill-icon">⌘</span>
+                <h3>HTML & CSS</h3>
+                <p>Website structure, styling and responsive layouts.</p>
+                <span class="skill-category">WEB DEVELOPMENT</span>
+            </div>
+
+            <div class="skill-card reveal">
+                <span class="skill-icon">⚡</span>
+                <h3>JavaScript</h3>
+                <p>Interactive web experiences and frontend scripting.</p>
+                <span class="skill-category">WEB DEVELOPMENT</span>
+            </div>
+
+            <div class="skill-card reveal">
+                <span class="skill-icon">⚗</span>
+                <h3>Flask</h3>
+                <p>Python web applications and backend fundamentals.</p>
+                <span class="skill-category">BACKEND</span>
+            </div>
+
+            <div class="skill-card reveal">
+                <span class="skill-icon">🗄️</span>
+                <h3>Databases & SQL</h3>
+                <p>PostgreSQL, SQLite and database operations.</p>
+                <span class="skill-category">DATABASES</span>
+            </div>
+
+            <div class="skill-card reveal">
+                <span class="skill-icon">🤖</span>
+                <h3>AI Tools</h3>
+                <p>Exploration of AI tools and intelligent automation.</p>
+                <span class="skill-category">TECHNOLOGY</span>
+            </div>
+
+            <div class="skill-card reveal">
+                <span class="skill-icon">✦</span>
+                <h3>Creative Design</h3>
+                <p>Visual design, content creation and video editing.</p>
+                <span class="skill-category">CREATIVE</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section class="section section-container" id="projects">
+
+        <div class="section-heading reveal">
+            <p class="section-label">03 / SELECTED WORK</p>
+            <h2>Things I'm <span class="gradient-text">Building.</span></h2>
+            <p class="section-subtitle">
+                Practical projects that reflect my learning journey.
+            </p>
+        </div>
+
+        <div class="projects-grid">
+
+            <article class="project-card reveal">
+                <div class="project-top">
+                    <span class="project-number">01</span>
+                    <span class="project-type">PYTHON</span>
+                </div>
+                <div class="project-symbol">💬</div>
+                <h3>Python Chat Application</h3>
+                <p>
+                    A TCP client-server chat application featuring
+                    two-way messaging through a graphical interface.
+                    Built using Python socket programming and Tkinter.
+                </p>
+                <div class="project-tags">
+                    <span>Python</span><span>TCP Sockets</span>
+                    <span>Tkinter</span><span>Threading</span>
+                </div>
+                <p class="project-status">Completed · Local Demo</p>
+                <a href="https://github.com/anannyamagesh0510/Python-Chat-Application"
+                   target="_blank" rel="noopener noreferrer" class="project-link">
+                    View GitHub ↗
+                </a>
+            </article>
+
+            <article class="project-card reveal">
+                <div class="project-top">
+                    <span class="project-number">02</span>
+                    <span class="project-type">WEB DEVELOPMENT</span>
+                </div>
+                <div class="project-symbol">◈</div>
+                <h3>Flask Registration Application</h3>
+                <p>
+                    A web-based user registration application developed
+                    using Python and Flask, demonstrating form handling
+                    and backend processing.
+                </p>
+                <div class="project-tags">
+                    <span>Python</span><span>Flask</span>
+                    <span>HTML</span><span>CSS</span>
+                </div>
+                <p class="project-status">Completed</p>
+                <a href="https://github.com/anannyamagesh0510/Flask-Registration-Application"
+                   target="_blank" rel="noopener noreferrer" class="project-link">
+                    View GitHub ↗
+                </a>
+            </article>
+
+            <article class="project-card reveal">
+                <div class="project-top">
+                    <span class="project-number">03</span>
+                    <span class="project-type">PYTHON GUI</span>
+                </div>
+                <div class="project-symbol">🧮</div>
+                <h3>Tkinter Calculator</h3>
+                <p>
+                    A desktop calculator application built with Python
+                    and Tkinter, demonstrating graphical user interface
+                    development and arithmetic operations.
+                </p>
+                <div class="project-tags">
+                    <span>Python</span><span>Tkinter</span><span>GUI</span>
+                </div>
+                <p class="project-status">Completed</p>
+                <a href="https://github.com/anannyamagesh0510/Python-Tkinter-Calculator"
+                   target="_blank" rel="noopener noreferrer" class="project-link">
+                    View GitHub ↗
+                </a>
+            </article>
+
+            <article class="project-card reveal">
+                <div class="project-top">
+                    <span class="project-number">04</span>
+                    <span class="project-type">DATABASES</span>
+                </div>
+                <div class="project-symbol">🗄️</div>
+                <h3>PostgreSQL Database Operations</h3>
+                <p>
+                    A collection of Python scripts exploring PostgreSQL
+                    connectivity, table creation, data insertion,
+                    retrieval and SQL operations.
+                </p>
+                <div class="project-tags">
+                    <span>Python</span><span>PostgreSQL</span><span>SQL</span>
+                </div>
+                <p class="project-status">Completed</p>
+                <a href="https://github.com/anannyamagesh0510/Python-PostgreSQL-Database-Operations"
+                   target="_blank" rel="noopener noreferrer" class="project-link">
+                    View GitHub ↗
+                </a>
+            </article>
+
+            <article class="project-card reveal">
+                <div class="project-top">
+                    <span class="project-number">05</span>
+                    <span class="project-type">WEB DEVELOPMENT</span>
+                </div>
+                <div class="project-symbol">✧</div>
+                <h3>Personal Portfolio Website</h3>
+                <p>
+                    A personal developer portfolio showcasing my
+                    technical skills, projects and learning journey.
+                    Includes a Flask-powered contact form and SQLite.
+                </p>
+                <div class="project-tags">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                    <span>Flask</span><span>SQLite</span>
+                </div>
+                <p class="project-status">In Progress</p>
+                <a href="https://github.com/anannyamagesh0510/Anannya-Magesh"
+                   target="_blank" rel="noopener noreferrer" class="project-link">
+                    View GitHub ↗
+                </a>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+
+    <section class="section section-container" id="achievements">
+
+        <div class="section-heading reveal">
+            <p class="section-label">04 / BEYOND TECHNOLOGY</p>
+            <h2>Achievements & <span class="gradient-text">Experiences.</span></h2>
+            <p class="section-subtitle">
+                Experiences that have shaped my interests and growth.
+            </p>
+        </div>
+
+        <div class="achievement-grid">
+
+            <div class="achievement-card glass-card reveal">
+                <span class="achievement-icon">🏅</span>
+                <h3>Sports & Discipline</h3>
+                <ul>
+                    <li>National-level Kho Kho participant</li>
+                    <li>School volleyball representative</li>
+                    <li>Green Senior Belt – Karate</li>
+                    <li>Experience in competitive sports</li>
+                </ul>
+            </div>
+
+            <div class="achievement-card glass-card reveal">
+                <span class="achievement-icon">✦</span>
+                <h3>Campus Involvement</h3>
+                <ul>
+                    <li>GDG on Campus NMIMS – PR & Marketing Core</li>
+                    <li>NMIMS Student Council – Sponsorship Committee</li>
+                    <li>Teamwork and communication</li>
+                    <li>Creative and collaborative projects</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="achievement-grid">
+
+            <div class="achievement-card glass-card reveal">
+                <span class="achievement-icon">📜</span>
+                <h3>Certifications & Job Simulations</h3>
+                <ul>
+                    <li>TCS GenAI Powered Data Analytics Job Simulation</li>
+                    <li>Automation AI Accelerator: From Copilot to Autonomous Agent</li>
+                    <li>Cybersecurity Analyst Job Simulation</li>
+                    <li>AI Tools Workshop</li>
+                </ul>
+            </div>
+
+            <div class="achievement-card glass-card reveal">
+                <span class="achievement-icon">🌐</span>
+                <h3>Languages</h3>
+                <ul>
+                    <li>English</li>
+                    <li>Hindi</li>
+                    <li>Tamil</li>
+                    <li>Marathi</li>
+                </ul>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- RESUME -->
+
+    <section class="section section-container" id="resume">
+
+        <div class="resume-card reveal">
+
+            <p class="section-label">05 / MY PROFILE</p>
+
+            <h2>
+                Let's make
+                <span class="gradient-text">something meaningful.</span>
+            </h2>
+
+            <p>
+                Interested in my journey? Explore my academic background,
+                technical projects, skills and experiences.
+            </p>
+
+            <a href="{{ url_for('static', filename='assets/documents/Personal Portfolio.pdf') }}"
+               class="primary-button" target="_blank"
+               rel="noopener noreferrer">
+                View My Resume ↗
+            </a>
+
+            <p class="resume-note">View my resume in PDF format.</p>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+
+    <section class="section section-container" id="contact">
+
+        <div class="section-heading reveal">
+            <p class="section-label">06 / GET IN TOUCH</p>
+            <h2>Have an idea? <span class="gradient-text">Let's talk.</span></h2>
+            <p class="section-subtitle">
+                Have an interesting opportunity, project or idea?
+                Send me a message.
+            </p>
+        </div>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                <div class="flash-container" id="flashContainer">
+                    {% for category, message in messages %}
+                        <div class="flash-message flash-{{ category }}" role="alert">
+                            {{ message }}
+                        </div>
+                    {% endfor %}
+                </div>
+            {% endif %}
+        {% endwith %}
+
+        <div class="contact-layout">
+
+            <div class="contact-info glass-card reveal">
+
+                <h3>Let's connect.</h3>
+
+                <p>
+                    I'm always interested in learning, collaborating
+                    and connecting with people in technology.
+                </p>
+
+                <div class="contact-detail">
+                    <span>✉</span>
+                    <div>
+                        <strong>Email</strong>
+                        <p>Send a message using the contact form.</p>
+                    </div>
+                </div>
+
+                <div class="contact-detail">
+                    <span>⌘</span>
+                    <div>
+                        <strong>Interests</strong>
+                        <p>Software · Technology · Creative Projects</p>
+                    </div>
+                </div>
+
+                <div class="contact-detail">
+                    <span>↗</span>
+                    <div>
+                        <strong>LinkedIn</strong>
+                        <p>
+                            <a href="https://www.linkedin.com/in/anannya-magesh-b9b24b30a/"
+                               target="_blank" rel="noopener noreferrer">
+                                Connect with me
+                            </a>
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <form class="contact-form glass-card reveal"
+                  action="{{ url_for('contact') }}"
+                  method="POST">
+
+                <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+
+
+            <div class="honeypot" aria-hidden="true">
+                <label for="extra_field">Leave this field empty</label>
+                <input type="text" id="extra_field" name="extra_field"
+                    tabindex="-1" autocomplete="new-password">
+            </div>
+
+
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name"
+                           placeholder="Enter your name"
+                           maxlength="100" autocomplete="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="Enter your email"
+                           maxlength="254" autocomplete="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message"
+                              rows="5" maxlength="5000"
+                              placeholder="Tell me what's on your mind..."
+                              required></textarea>
+                </div>
+
+                <button type="submit" class="primary-button submit-button">
+                    Send Message <span>↗</span>
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+
+    <a href="#home" class="logo">AM<span>.</span></a>
+
+    <p>
+        © <span id="currentYear">2026</span>
+        Anannya Magesh. Built with curiosity & code.
+    </p>
+
+    <a href="#home" class="back-to-top">Back to top ↑</a>
+
+</footer>
+
+<script src="{{ url_for('static', filename='js/script.js') }}" defer></script>
+
+</body>
+</html>
