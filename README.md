@@ -6,6 +6,10 @@ A personal portfolio website built to showcase my technical skills, projects, ac
 
 This portfolio provides an overview of my background, technical interests, projects, and opportunities for collaboration.
 
+It serves as a central platform to explore my work, development journey, and experience with different technologies.
+
+**Project Status:** Completed
+
 ## 🛠️ Tech Stack
 
 - **Frontend:** HTML5, CSS3, JavaScript
@@ -19,11 +23,25 @@ This portfolio provides an overview of my background, technical interests, proje
 - Responsive and mobile-friendly design
 - Interactive navigation
 - Animated homepage elements
-- Dedicated projects and skills sections
+- Dedicated About, Skills, and Projects sections
+- Achievements section
 - Contact form with server-side validation
 - SQLite database for storing contact messages
 - Email notification integration
 - Resume access
+
+## 💻 Projects
+
+Here are some of the projects I have developed or am currently working on:
+
+| Project | Description | Status |
+|---|---|---|
+| [Python Chat Application](https://github.com/anannyamagesh0510/Python-Chat-Application) | A chat application developed using Python. | Completed |
+| [Flask Registration Application](https://github.com/anannyamagesh0510/Flask-Registration-Application) | A web-based registration application using Flask. | Completed |
+| [Python Tkinter Calculator](https://github.com/anannyamagesh0510/Python-Tkinter-Calculator) | A desktop calculator developed using Tkinter. | Completed |
+| [Python PostgreSQL Database Operations](https://github.com/anannyamagesh0510/Python-PostgreSQL-Database-Operations) | Database operations using Python and PostgreSQL. | Completed |
+| [PennyWise – Money Tracker](https://github.com/anannyamagesh0510/PennyWise) | A personal expense tracker built using Flask. | Completed |
+| Student Study Planner | A Python and Tkinter application planned with timetable, attendance tracking, and reminders. | In Development |
 
 ## 📁 Project Structure
 
@@ -33,6 +51,7 @@ AnannyaPortfolio/
 ├── app.py
 ├── requirements.txt
 ├── .gitignore
+├── README.md
 │
 ├── templates/
 │   └── index.html
@@ -50,39 +69,55 @@ AnannyaPortfolio/
 
 ## ⚙️ Run Locally
 
-1. Clone the repository:
+Follow these steps to run the project on your computer.
 
-   ```bash
-   git clone https://github.com/anannyamagesh0510/AnannyaPortfolio.git
-   ```
+**1. Clone the repository**
 
-2. Navigate into the project:
+```bash
+git clone https://github.com/anannyamagesh0510/AnannyaPortfolio.git
+```
 
-   ```bash
-   cd AnannyaPortfolio
-   ```
+**2. Navigate into the project**
 
-3. Create and activate a virtual environment:
+```bash
+cd AnannyaPortfolio
+```
 
-   ```bash
-   python -m venv .venv
-   ```
+**3. Create a virtual environment**
 
-4. Install dependencies:
+```bash
+python -m venv .venv
+```
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+**4. Activate the virtual environment**
 
-5. Configure the required environment variables for Flask and email integration.
+For Windows PowerShell:
 
-6. Start the application:
+```powershell
+.venv\Scripts\Activate
+```
 
-   ```bash
-   python app.py
-   ```
+**5. Install dependencies**
 
-7. Open `http://127.0.0.1:5000` in your browser.
+```bash
+pip install -r requirements.txt
+```
+
+**6. Configure environment variables**
+
+Configure the required environment variables for Flask and email integration. Store sensitive credentials in a local `.env` file.
+
+**7. Start the application**
+
+```bash
+python app.py
+```
+
+**8. Open the website**
+
+Visit:
+
+http://127.0.0.1:5000
 
 ## 🔐 Security
 
@@ -94,9 +129,14 @@ AnannyaPortfolio/
 
 **Anannya Magesh**
 
-- GitHub: [anannyamagesh0510](https://github.com/anannyamagesh0510)
-- LinkedIn: [Connect with me](https://www.linkedin.com/in/anannya-magesh-b9b24b30a/)
+Computer Engineering Student | Aspiring Software Developer
+
+### Connect With Me
+
+- **GitHub:** [anannyamagesh0510](https://github.com/anannyamagesh0510)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/anannya-magesh-b9b24b30a/)
+- **Portfolio Repository:** [AnannyaPortfolio](https://github.com/anannyamagesh0510/AnannyaPortfolio)
 
 ---
 
-*Built with curiosity, creativity, and a passion for technology.*
+*Built with curiosity, creativity, and a passion for technology.* 🚀
